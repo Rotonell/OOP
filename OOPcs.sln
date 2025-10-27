@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Point", "Point\Point.csproj", "{D4B2E1D4-E70C-4938-9239-2CC96B0B5D73}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Calculator", "Calculator\Calculator.csproj", "{D163A82A-5809-41C4-AA9D-290A74A57252}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D4B2E1D4-E70C-4938-9239-2CC96B0B5D73}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D4B2E1D4-E70C-4938-9239-2CC96B0B5D73}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D4B2E1D4-E70C-4938-9239-2CC96B0B5D73}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D4B2E1D4-E70C-4938-9239-2CC96B0B5D73}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D163A82A-5809-41C4-AA9D-290A74A57252}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D163A82A-5809-41C4-AA9D-290A74A57252}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D163A82A-5809-41C4-AA9D-290A74A57252}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D163A82A-5809-41C4-AA9D-290A74A57252}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D174A355-ECC6-4A42-9990-171E9AD0F278}
+	EndGlobalSection
+EndGlobal
