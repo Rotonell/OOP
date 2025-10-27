@@ -27,7 +27,7 @@ namespace Calculator
 		}
 		private double Calc1()
 		{
-			Console.WriteLine("Calc 1");
+			//Console.WriteLine("Calc 1");
 			double x = Calc2();
 			while (position<expression.Length)
 			{
@@ -45,7 +45,7 @@ namespace Calculator
 
 		private double Calc2()
 		{
-			Console.WriteLine("Calc 2");
+			//Console.WriteLine("Calc 2");
 			double x = Calc3();
 			while (position<expression.Length)
 			{
@@ -62,7 +62,7 @@ namespace Calculator
 
 		private double Calc3()
 		{
-			Console.WriteLine("Calc 3");
+			//Console.WriteLine("Calc 3");
 			if (position<expression.Length && expression[position]=='(')
 			{
 				position++;
@@ -78,7 +78,7 @@ namespace Calculator
 
 		private double Calc4()
 		{
-			Console.WriteLine("Calc 4");
+			//Console.WriteLine("Calc 4");
 			int start = position;
 
 			while (position<expression.Length
